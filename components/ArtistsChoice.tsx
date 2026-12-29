@@ -1,5 +1,5 @@
 // Replace with the link to your Blind Box Google Form
-const AC_FORM_URL = 'https://forms.gle/COMING_SOON'
+const AC_FORM_URL = 'https://forms.gle/FxxaXBA1b3Nhd9T76'
 
 const options = [
   {
